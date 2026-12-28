@@ -1,3 +1,4 @@
+// Film Lab & Darkroom
 const CACHE='analoglab-public-2.9.3-shell-v1';
 const shell=new URL('index.html',self.registration.scope).href;
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.add(shell))));
